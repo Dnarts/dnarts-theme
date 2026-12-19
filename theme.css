@@ -1222,6 +1222,23 @@ body.dnarts-no-heading-rules .HyperMD-header-2 {
   border-top: 1px solid var(--dnarts-line);
 }
 
+/* Built-in theme brightness (separately for Light & Dark modes via Style Settings) */
+body.theme-light {
+  --dnarts-brightness-light: 100%;
+}
+
+body.theme-dark {
+  --dnarts-brightness-dark: 100%;
+}
+
+body.theme-light .app-container {
+  filter: brightness(var(--dnarts-brightness-light, 100%));
+}
+
+body.theme-dark .app-container {
+  filter: brightness(var(--dnarts-brightness-dark, 100%));
+}
+
 /* Blockquotes */
 .markdown-rendered blockquote {
   border-left: 3px solid var(--dnarts-accent);
@@ -1565,6 +1582,26 @@ settings:
         step: 20
         format: px
     -
+        id: dnarts-brightness-light
+        title: Brightness (Light Mode)
+        description: "Adjust overall brightness for Light mode (50%–150%, default 100%)."
+        type: variable-number-slider
+        default: 100
+        min: 50
+        max: 150
+        step: 1
+        format: "%"
+    -
+        id: dnarts-brightness-dark
+        title: Brightness (Dark Mode)
+        description: "Adjust overall brightness for Dark mode (50%–150%, default 100%)."
+        type: variable-number-slider
+        default: 100
+        min: 50
+        max: 150
+        step: 1
+        format: "%"
+    -
         id: dnarts-he-font
         title: Hebrew Font
         description: "Choose the Hebrew font independently of the main typography preset. Auto uses Open Sans (Grotesk) and Heebo (Open Sans Flex / Mono)."
@@ -1626,3 +1663,9 @@ settings:
                 label: "1.5 (150%)"
                 value: dnarts-he-scale-150
 */
+/* agent client: softer chat text in dark palettes */
+body.theme-dark .agent-client-message-renderer {
+  --text-normal: color-mix(in srgb, var(--dnarts-ink) 80%, var(--background-primary));
+  --bold-color: color-mix(in srgb, var(--dnarts-ink) 86%, var(--background-primary));
+  color: var(--text-normal);
+}
