@@ -1020,6 +1020,10 @@ body.theme-dark {
 
   --blockquote-border-color: var(--dnarts-accent);
   --blockquote-background-color: var(--dnarts-surface);
+  --color-cyan: var(--dnarts-blue);
+  --color-purple: var(--dnarts-accent);
+  --color-pink: var(--dnarts-red);
+
   --code-background: var(--dnarts-surface);
   --code-normal: var(--dnarts-ink);
   --code-comment: var(--dnarts-mid);
@@ -1027,6 +1031,11 @@ body.theme-dark {
   --code-string: var(--dnarts-green);
   --code-value: var(--dnarts-blue);
   --code-function: var(--dnarts-blue);
+  --code-property: var(--dnarts-blue);
+  --code-important: var(--dnarts-red);
+  --code-tag: var(--dnarts-accent);
+  --code-operator: var(--dnarts-ink);
+  --code-punctuation: var(--dnarts-mid);
 
   --table-border-color: var(--dnarts-line);
   --table-header-background: var(--dnarts-surface);
@@ -1228,6 +1237,35 @@ body.dnarts-no-heading-rules .HyperMD-header-2 {
 .markdown-rendered pre code {
   border: none;
   padding: 0;
+  color: var(--dnarts-ink);
+}
+
+.markdown-rendered pre .token.property,
+.markdown-rendered pre .token.attr-name,
+.markdown-rendered pre .token.variable {
+  color: var(--dnarts-blue);
+}
+
+.markdown-rendered pre .token.comment {
+  color: var(--dnarts-mid);
+}
+
+.markdown-rendered pre .token.string,
+.markdown-rendered pre .token.attr-value {
+  color: var(--dnarts-green);
+}
+
+.markdown-rendered pre .token.keyword,
+.markdown-rendered pre .token.selector,
+.markdown-rendered pre .token.tag {
+  color: var(--dnarts-accent);
+}
+
+.markdown-rendered pre .token.number,
+.markdown-rendered pre .token.boolean,
+.markdown-rendered pre .token.constant,
+.markdown-rendered pre .token.function {
+  color: var(--dnarts-ink);
 }
 
 /* Tables */
