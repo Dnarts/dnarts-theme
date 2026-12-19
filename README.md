@@ -2,6 +2,16 @@
 
 A minimalist Swiss / Bauhaus multi-palette theme for Obsidian with **6 color palettes** (12 Light/Dark combinations), **3 typography presets**, **Obsidian Canvas support**, and **live embedded Hebrew font scaling** via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
 
+![Dnarts Theme — Light (Braun) & Dark (Bauhaus)](screenshot.png)
+
+<details>
+<summary>Full Light & Dark Previews</summary>
+
+![Dnarts Theme — Light Mode (Braun)](screenshot-light.png)
+![Dnarts Theme — Dark Mode (Bauhaus)](screenshot-dark.png)
+
+</details>
+
 ## Features
 
 - **6 Color Palettes (Light & Dark modes = 12 combinations)**
