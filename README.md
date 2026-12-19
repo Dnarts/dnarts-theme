@@ -1,6 +1,6 @@
 # Dnarts Theme for Obsidian
 
-A minimalist Swiss / Bauhaus multi-palette theme for Obsidian with **6 color palettes** (12 Light/Dark combinations), **3 typography presets**, **Obsidian Canvas support**, and **live embedded Hebrew font scaling** via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
+**Built-in Hebrew fonts & live Hebrew scaling (`0.5`–`1.5`)** in a minimalist Swiss / Bauhaus Obsidian theme — complete with **6 color palettes** (12 Light/Dark combinations), **3 typography presets**, and **Obsidian Canvas support** via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
 
 ![Dnarts Theme — Light (Braun) & Dark (Bauhaus)](screenshot.png)
 
@@ -14,6 +14,10 @@ A minimalist Swiss / Bauhaus multi-palette theme for Obsidian with **6 color pal
 
 ## Features
 
+- **Independent Hebrew Font Selector & Live Scale (`0.5` – `1.5`)**
+  - Pick **Auto**, **Open Sans**, **Heebo**, or **IBM Plex Sans Hebrew** independently of your main typography preset in Style Settings.
+  - Self-contained embedded `@font-face` subsets with `size-adjust` — scales **only** Hebrew glyphs (`U+0590–05FF`) across Live Preview, Reading Mode, Canvas, tables, and headings, without needing `[lang="he"]` or JavaScript. Works fully offline on desktop and mobile.
+  - Default scale is `1.1` (`110%`).
 - **6 Color Palettes (Light & Dark modes = 12 combinations)**
   - `01 · Bauhaus (Dark) / Braun (Light)` *(default)*
   - `02 · Braun (Dark) / Bauhaus (Light)`
@@ -25,10 +29,6 @@ A minimalist Swiss / Bauhaus multi-palette theme for Obsidian with **6 color pal
   - `Aa Grotesk` *(default — embedded **Open Sans** for Hebrew)*
   - `Aa Open Sans Flex` *(embedded **Heebo** for Hebrew)*
   - `01 Mono` *(embedded **Heebo** for Hebrew; **IBM Plex Sans Hebrew** for code blocks)*
-- **Independent Hebrew Font Selector & Live Scale (`0.5` – `1.5`)**
-  - Pick **Auto**, **Open Sans**, **Heebo**, or **IBM Plex Sans Hebrew** independently of your main typography preset in Style Settings.
-  - Self-contained `@font-face` subsets with `size-adjust` — scales **only** Hebrew glyphs (`U+0590–05FF`) across Live Preview, Reading Mode, Canvas, tables, and headings, without needing `[lang="he"]` or JavaScript.
-  - Default is `1.1` (`110%`).
 - **Swiss Geometry & Reading Controls**
   - Sharp corners (`0px`) by default, toggleable to rounded corners.
   - Optional hide toggle for heading underlines (`inline-title`, `H1`, `H2`).
