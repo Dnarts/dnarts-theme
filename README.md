@@ -1,6 +1,8 @@
 # Dnarts Theme for Obsidian
 
-**Built-in Hebrew fonts & live Hebrew scaling (`0.5`–`1.5`)** in a minimalist Swiss / Bauhaus Obsidian theme — complete with **6 color palettes** (12 Light/Dark combinations), **3 typography presets**, and **Obsidian Canvas support** via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
+**Built-in Hebrew fonts & live Hebrew scaling (`0.5`–`1.5`)** in a minimalist Swiss / Bauhaus Obsidian theme — complete with **6 color palettes** (12 Light/Dark combinations), **3 typography presets**, and **Obsidian Canvas support**.
+
+Control every option directly from the status bar and settings with the companion plugin **[Dnarts Theme Control](https://community.obsidian.md/plugins/dnarts-theme-control)** (or via [Style Settings](https://github.com/mgmeyers/obsidian-style-settings)).
 
 ![Dnarts Theme — Light (Braun) & Dark (Bauhaus)](screenshot.png)
 
@@ -42,4 +44,4 @@
 
 1. Download `manifest.json` and `theme.css` into your vault's `.obsidian/themes/Dnarts/` folder.
 2. In Obsidian: **Settings → Appearance → Themes → Dnarts**.
-3. Install and enable **Style Settings** to switch palettes, typography modes, corners, heading underlines, line width, and Hebrew font scale.
+3. Install **[Dnarts Theme Control](https://community.obsidian.md/plugins/dnarts-theme-control)** (recommended — includes a status bar text-only brightness slider `30%–100%`, quick palette menu, HTML viewer & Agent Client sync) or **Style Settings**.
