@@ -375,9 +375,9 @@
 
 /* Hebrew live scale classes (controlled by Style Settings) */
 body {
-  --dnarts-he-heebo: 'DnartsHeebo-120';
-  --dnarts-he-opensans: 'DnartsOpenSans-120';
-  --dnarts-he-plex: 'DnartsPlexHe-120';
+  --dnarts-he-heebo: 'DnartsHeebo-110';
+  --dnarts-he-opensans: 'DnartsOpenSans-110';
+  --dnarts-he-plex: 'DnartsPlexHe-110';
 }
 body.dnarts-he-scale-50 {
   --dnarts-he-heebo: 'DnartsHeebo-50';
@@ -1587,10 +1587,10 @@ settings:
     -
         id: dnarts-he-scale
         title: Hebrew Font Scale
-        description: "Applies to all Hebrew text across Obsidian (Live Preview, Reading Mode, Canvas, tables, headings). 1.2 matches RU/EN caps height."
+        description: "Applies to all Hebrew text across Obsidian (Live Preview, Reading Mode, Canvas, tables, headings). Default is 1.1 (110%)."
         type: class-select
         allowEmpty: false
-        default: dnarts-he-scale-120
+        default: dnarts-he-scale-110
         options:
             -
                 label: "0.5 (50%)"

@@ -28,7 +28,7 @@ A minimalist Swiss / Bauhaus multi-palette theme for Obsidian with **6 color pal
 - **Independent Hebrew Font Selector & Live Scale (`0.5` – `1.5`)**
   - Pick **Auto**, **Open Sans**, **Heebo**, or **IBM Plex Sans Hebrew** independently of your main typography preset in Style Settings.
   - Self-contained `@font-face` subsets with `size-adjust` — scales **only** Hebrew glyphs (`U+0590–05FF`) across Live Preview, Reading Mode, Canvas, tables, and headings, without needing `[lang="he"]` or JavaScript.
-  - Default is `1.2` (~RU/EN caps height).
+  - Default is `1.1` (`110%`).
 - **Swiss Geometry & Reading Controls**
   - Sharp corners (`0px`) by default, toggleable to rounded corners.
   - Optional hide toggle for heading underlines (`inline-title`, `H1`, `H2`).
