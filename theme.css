@@ -1640,3 +1640,25 @@ body.theme-light .agent-client-message-renderer {
   --bold-color: var(--dnarts-text-ink, var(--dnarts-ink));
   color: var(--text-normal);
 }
+
+/* agent client: flush-left bullet lists with compact nesting */
+.agent-client-message-renderer ul,
+.agent-client-message-renderer ol {
+  padding-inline-start: 1.05em;
+  margin-inline-start: 0;
+}
+
+.agent-client-message-renderer li > ul,
+.agent-client-message-renderer li > ol {
+  padding-inline-start: 0.7em;
+  margin-inline-start: 0;
+}
+
+.agent-client-message-renderer li {
+  margin-inline-start: 0;
+  padding-inline-start: 0;
+}
+
+.agent-client-message-renderer ul > li::marker {
+  color: var(--dnarts-text-mid, var(--dnarts-mid));
+}
