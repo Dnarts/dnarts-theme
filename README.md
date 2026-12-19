@@ -23,9 +23,10 @@ A minimalist Swiss / Bauhaus multi-palette theme for Obsidian with **6 color pal
   - `06 · Coffee (Espresso & Terracotta)`
 - **3 Typography Modes**
   - `Aa Grotesk` *(default — embedded **Open Sans** for Hebrew)*
-  - `Aa Open Sans Flex` *(embedded **Open Sans** for Hebrew)*
+  - `Aa Open Sans Flex` *(embedded **Heebo** for Hebrew)*
   - `01 Mono` *(embedded **Heebo** for Hebrew; **IBM Plex Sans Hebrew** for code blocks)*
-- **Live Hebrew Font Scale (`0.5` – `1.5`)**
+- **Independent Hebrew Font Selector & Live Scale (`0.5` – `1.5`)**
+  - Pick **Auto**, **Open Sans**, **Heebo**, or **IBM Plex Sans Hebrew** independently of your main typography preset in Style Settings.
   - Self-contained `@font-face` subsets with `size-adjust` — scales **only** Hebrew glyphs (`U+0590–05FF`) across Live Preview, Reading Mode, Canvas, tables, and headings, without needing `[lang="he"]` or JavaScript.
   - Default is `1.2` (~RU/EN caps height).
 - **Swiss Geometry & Reading Controls**

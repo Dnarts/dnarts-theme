@@ -438,8 +438,9 @@ body.dnarts-he-scale-150 {
 /* ---------- 1. DEFAULT & BASE TYPOGRAPHY PRESETS ---------- */
 body,
 body.dnarts-type-grotesk {
-  --dnarts-font-sans: var(--dnarts-he-opensans), "Google Sans Flex", "Helvetica Neue", Helvetica, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  --dnarts-font-he: var(--dnarts-he-opensans), "Arial Hebrew", Arial, sans-serif;
+  --dnarts-he-active: var(--dnarts-he-opensans);
+  --dnarts-font-sans: var(--dnarts-he-active), "Google Sans Flex", "Helvetica Neue", Helvetica, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --dnarts-font-he: var(--dnarts-he-active), "Arial Hebrew", Arial, sans-serif;
   --dnarts-font-mono: var(--dnarts-he-plex), "Google Sans Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --dnarts-heading-weight: 500;
   --dnarts-heading-tracking: -0.035em;
@@ -453,10 +454,11 @@ body.dnarts-type-grotesk {
 }
 
 body.dnarts-type-opensans {
-  --dnarts-font-sans: var(--dnarts-he-opensans), "Open Sans Flex", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --dnarts-font-he: var(--dnarts-he-opensans), "Arial Hebrew", sans-serif;
+  --dnarts-he-active: var(--dnarts-he-heebo);
+  --dnarts-font-sans: var(--dnarts-he-active), "Open Sans Flex", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --dnarts-font-he: var(--dnarts-he-active), "Arial Hebrew", sans-serif;
   --dnarts-font-mono: var(--dnarts-he-plex), "Google Sans Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --dnarts-heading-weight: 500;
+  --dnarts-heading-weight: 550;
   --dnarts-heading-tracking: -0.025em;
   --dnarts-body-size: 16.5px;
   --dnarts-line-height: 1.66;
@@ -468,10 +470,11 @@ body.dnarts-type-opensans {
 }
 
 body.dnarts-type-mono {
-  --dnarts-font-sans: var(--dnarts-he-heebo), "Google Sans Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --dnarts-font-he: var(--dnarts-he-heebo), "Arial Hebrew", sans-serif;
-  --dnarts-font-mono: var(--dnarts-he-heebo), "Google Sans Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --dnarts-heading-weight: 500;
+  --dnarts-he-active: var(--dnarts-he-heebo);
+  --dnarts-font-sans: var(--dnarts-he-active), "Google Sans Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --dnarts-font-he: var(--dnarts-he-active), "Arial Hebrew", sans-serif;
+  --dnarts-font-mono: var(--dnarts-he-active), "Google Sans Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --dnarts-heading-weight: 550;
   --dnarts-heading-tracking: -0.03em;
   --dnarts-body-size: 15px;
   --dnarts-line-height: 1.66;
@@ -480,6 +483,28 @@ body.dnarts-type-mono {
   --font-editor-theme: var(--dnarts-font-sans);
   --font-interface-theme: var(--dnarts-font-sans);
   --font-monospace-theme: var(--dnarts-font-mono);
+}
+
+/* Independent Hebrew font override (higher specificity so it overrides every typography preset) */
+body.dnarts-he-font-opensans,
+body.dnarts-type-grotesk.dnarts-he-font-opensans,
+body.dnarts-type-opensans.dnarts-he-font-opensans,
+body.dnarts-type-mono.dnarts-he-font-opensans {
+  --dnarts-he-active: var(--dnarts-he-opensans);
+}
+
+body.dnarts-he-font-heebo,
+body.dnarts-type-grotesk.dnarts-he-font-heebo,
+body.dnarts-type-opensans.dnarts-he-font-heebo,
+body.dnarts-type-mono.dnarts-he-font-heebo {
+  --dnarts-he-active: var(--dnarts-he-heebo);
+}
+
+body.dnarts-he-font-plex,
+body.dnarts-type-grotesk.dnarts-he-font-plex,
+body.dnarts-type-opensans.dnarts-he-font-plex,
+body.dnarts-type-mono.dnarts-he-font-plex {
+  --dnarts-he-active: var(--dnarts-he-plex);
 }
 
 /* ---------- 2. SHARED THEME TOKENS & SWISS GEOMETRY ---------- */
@@ -1539,6 +1564,26 @@ settings:
         max: 1100
         step: 20
         format: px
+    -
+        id: dnarts-he-font
+        title: Hebrew Font
+        description: "Choose the Hebrew font independently of the main typography preset. Auto uses Open Sans (Grotesk) and Heebo (Open Sans Flex / Mono)."
+        type: class-select
+        allowEmpty: false
+        default: dnarts-he-font-auto
+        options:
+            -
+                label: "Auto (match preset)"
+                value: dnarts-he-font-auto
+            -
+                label: "Open Sans"
+                value: dnarts-he-font-opensans
+            -
+                label: "Heebo"
+                value: dnarts-he-font-heebo
+            -
+                label: "IBM Plex Sans Hebrew"
+                value: dnarts-he-font-plex
     -
         id: dnarts-he-scale
         title: Hebrew Font Scale
