@@ -1654,6 +1654,7 @@ body.theme-light .agent-client-message-renderer {
   margin-inline-start: 0;
 }
 
+.agent-client-message-renderer .markdown-rendered li,
 .agent-client-message-renderer li {
   margin-inline-start: 0;
   padding-inline-start: 0;
