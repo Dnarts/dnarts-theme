@@ -991,9 +991,9 @@ body.theme-dark {
   --background-modifier-error-hover: var(--dnarts-err-bg);
   --background-modifier-success: var(--dnarts-ok-bg);
 
-  --text-normal: var(--dnarts-ink);
-  --text-muted: var(--dnarts-mid);
-  --text-faint: color-mix(in srgb, var(--dnarts-mid) 72%, transparent);
+  --text-normal: var(--dnarts-text-ink, var(--dnarts-ink));
+  --text-muted: var(--dnarts-text-mid, var(--dnarts-mid));
+  --text-faint: color-mix(in srgb, var(--dnarts-text-mid, var(--dnarts-mid)) 72%, transparent);
   --text-on-accent: var(--dnarts-on-accent);
   --text-on-accent-inverted: var(--dnarts-ink);
   --text-error: var(--dnarts-err-ink);
@@ -1028,18 +1028,18 @@ body.theme-dark {
   --divider-color: var(--dnarts-line);
   --divider-color-hover: var(--dnarts-rule);
   --tab-background-active: var(--dnarts-paper);
-  --tab-text-color: var(--dnarts-mid);
-  --tab-text-color-active: var(--dnarts-ink);
-  --tab-text-color-focused-active: var(--dnarts-ink);
+  --tab-text-color: var(--dnarts-text-mid, var(--dnarts-mid));
+  --tab-text-color-active: var(--dnarts-text-ink, var(--dnarts-ink));
+  --tab-text-color-focused-active: var(--dnarts-text-ink, var(--dnarts-ink));
   --tab-outline-color: var(--dnarts-line);
   --titlebar-background: var(--dnarts-bg);
   --titlebar-background-focused: var(--dnarts-bg);
   --ribbon-background: var(--dnarts-bg);
   --ribbon-background-collapsed: var(--dnarts-bg);
 
-  --nav-item-color: var(--dnarts-mid);
-  --nav-item-color-hover: var(--dnarts-ink);
-  --nav-item-color-active: var(--dnarts-ink);
+  --nav-item-color: var(--dnarts-text-mid, var(--dnarts-mid));
+  --nav-item-color-hover: var(--dnarts-text-ink, var(--dnarts-ink));
+  --nav-item-color-active: var(--dnarts-text-ink, var(--dnarts-ink));
   --nav-item-background-hover: var(--dnarts-surface);
   --nav-item-background-active: var(--dnarts-surface);
 
@@ -1050,7 +1050,7 @@ body.theme-dark {
   --color-pink: var(--dnarts-red);
 
   --code-background: var(--dnarts-surface);
-  --code-normal: var(--dnarts-ink);
+  --code-normal: var(--dnarts-text-ink, var(--dnarts-ink));
   --code-comment: var(--dnarts-mid);
   --code-keyword: var(--dnarts-accent);
   --code-string: var(--dnarts-green);
@@ -1109,16 +1109,16 @@ body.theme-dark {
   --icon-color-focused: var(--dnarts-accent);
 
   --status-bar-background: var(--dnarts-bg);
-  --status-bar-text-color: var(--dnarts-mid);
+  --status-bar-text-color: var(--dnarts-text-mid, var(--dnarts-mid));
   --status-bar-border-color: var(--dnarts-line);
 
-  --inline-title-color: var(--dnarts-ink);
-  --h1-color: var(--dnarts-ink);
-  --h2-color: var(--dnarts-ink);
-  --h3-color: var(--dnarts-ink);
-  --h4-color: var(--dnarts-ink);
-  --h5-color: var(--dnarts-mid);
-  --h6-color: var(--dnarts-mid);
+  --inline-title-color: var(--dnarts-text-ink, var(--dnarts-ink));
+  --h1-color: var(--dnarts-text-ink, var(--dnarts-ink));
+  --h2-color: var(--dnarts-text-ink, var(--dnarts-ink));
+  --h3-color: var(--dnarts-text-ink, var(--dnarts-ink));
+  --h4-color: var(--dnarts-text-ink, var(--dnarts-ink));
+  --h5-color: var(--dnarts-text-mid, var(--dnarts-mid));
+  --h6-color: var(--dnarts-text-mid, var(--dnarts-mid));
 
   --hr-color: var(--dnarts-rule);
 }
@@ -1222,21 +1222,11 @@ body.dnarts-no-heading-rules .HyperMD-header-2 {
   border-top: 1px solid var(--dnarts-line);
 }
 
-/* Built-in theme brightness (separately for Light & Dark modes via Style Settings) */
-body.theme-light {
-  --dnarts-brightness-light: 100%;
-}
-
+/* Text-only brightness tokens (controlled by Dnarts Theme Control; backgrounds/images untouched) */
+body.theme-light,
 body.theme-dark {
-  --dnarts-brightness-dark: 100%;
-}
-
-body.theme-light .app-container {
-  filter: brightness(var(--dnarts-brightness-light, 100%));
-}
-
-body.theme-dark .app-container {
-  filter: brightness(var(--dnarts-brightness-dark, 100%));
+  --dnarts-text-ink: var(--dnarts-ink);
+  --dnarts-text-mid: var(--dnarts-mid);
 }
 
 /* Blockquotes */
@@ -1244,7 +1234,7 @@ body.theme-dark .app-container {
   border-left: 3px solid var(--dnarts-accent);
   background: var(--dnarts-surface);
   padding: 12px 16px;
-  color: var(--dnarts-ink);
+  color: var(--dnarts-text-ink, var(--dnarts-ink));
 }
 
 /* Callouts */
@@ -1279,7 +1269,7 @@ body.theme-dark .app-container {
 .markdown-rendered pre code {
   border: none;
   padding: 0;
-  color: var(--dnarts-ink);
+  color: var(--dnarts-text-ink, var(--dnarts-ink));
 }
 
 .markdown-rendered pre .token.property,
@@ -1324,7 +1314,7 @@ body.theme-dark .app-container {
   letter-spacing: 0.04em;
   background: var(--dnarts-surface);
   border-bottom: 2px solid var(--dnarts-rule);
-  color: var(--dnarts-ink);
+  color: var(--dnarts-text-ink, var(--dnarts-ink));
 }
 
 .markdown-rendered td,
@@ -1488,7 +1478,7 @@ body.theme-dark {
 .canvas-group-label {
   font-family: var(--dnarts-font-sans);
   font-weight: 700;
-  color: var(--dnarts-ink);
+  color: var(--dnarts-text-ink, var(--dnarts-ink));
   border-radius: var(--radius-s);
 }
 
@@ -1581,26 +1571,6 @@ settings:
         max: 1100
         step: 20
         format: px
-    -
-        id: dnarts-brightness-light
-        title: Brightness (Light Mode)
-        description: "Adjust overall brightness for Light mode (50%–150%, default 100%)."
-        type: variable-number-slider
-        default: 100
-        min: 50
-        max: 150
-        step: 1
-        format: "%"
-    -
-        id: dnarts-brightness-dark
-        title: Brightness (Dark Mode)
-        description: "Adjust overall brightness for Dark mode (50%–150%, default 100%)."
-        type: variable-number-slider
-        default: 100
-        min: 50
-        max: 150
-        step: 1
-        format: "%"
     -
         id: dnarts-he-font
         title: Hebrew Font
