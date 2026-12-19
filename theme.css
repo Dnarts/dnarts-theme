@@ -1633,9 +1633,10 @@ settings:
                 label: "1.5 (150%)"
                 value: dnarts-he-scale-150
 */
-/* agent client: softer chat text in dark palettes */
-body.theme-dark .agent-client-message-renderer {
-  --text-normal: color-mix(in srgb, var(--dnarts-ink) 80%, var(--background-primary));
-  --bold-color: color-mix(in srgb, var(--dnarts-ink) 86%, var(--background-primary));
+/* agent client: follows Dnarts text brightness slider */
+body.theme-dark .agent-client-message-renderer,
+body.theme-light .agent-client-message-renderer {
+  --text-normal: var(--dnarts-text-ink, var(--dnarts-ink));
+  --bold-color: var(--dnarts-text-ink, var(--dnarts-ink));
   color: var(--text-normal);
 }
