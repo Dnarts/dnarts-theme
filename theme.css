@@ -1641,6 +1641,17 @@ body.theme-light .agent-client-message-renderer {
   color: var(--text-normal);
 }
 
+/* agent client: default 01 Mono typography */
+.agent-client-chat-view-container,
+.agent-client-message-renderer,
+.agent-client-message-renderer .markdown-rendered {
+  --font-text: var(--dnarts-font-mono);
+  --font-editor: var(--dnarts-font-mono);
+  font-family: var(--dnarts-font-mono);
+  font-size: 15px;
+  line-height: 1.66;
+}
+
 /* agent client: flush-left bullet lists with compact nesting */
 .agent-client-message-renderer ul,
 .agent-client-message-renderer ol {
